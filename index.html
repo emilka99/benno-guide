@@ -6,7 +6,7 @@
   <title>Benno – Krakowski Przewodnik / City Guide</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <!-- Lato font loaded via style.css @import -->
+  <!-- Poppins font loaded via style.css @import -->
   <link rel="stylesheet" href="style.css">
 </head>
 <body class="lang-pl">
@@ -17,12 +17,13 @@
     <img src="images/hero.jpg" alt="Kraków panorama">
   </div>
   <div class="hero-center">
+    <img src="images/sygnet.svg" alt="" class="hero-sygnet-img" aria-hidden="true">
     <img src="images/benno-logo.png" alt="Benno" class="hero-logo-img">
     <p class="hero-subtitle lang-pl">Twój krakowski przewodnik</p>
     <p class="hero-subtitle lang-en">Your Kraków guide</p>
     <div class="hero-lang-btns">
       <button class="pill-btn pill-btn--dark" id="btn-pl" onclick="setLang('pl')">PL</button>
-      <button class="pill-btn pill-btn--outline" id="btn-en" onclick="setLang('en')">ENG</button>
+      <button class="pill-btn pill-btn--white" id="btn-en" onclick="setLang('en')">ENG</button>
     </div>
   </div>
   <div class="hero-bar"></div>
@@ -34,11 +35,13 @@
     <img src="images/benno-logo.png" alt="Benno" class="nav-logo-img">
   </a>
   <ul class="nav-links" id="nav-links">
+    <li><a href="#regulamin" class="lang-pl">Regulamin</a><a href="#regulamin" class="lang-en">Rules</a></li>
     <li><a href="#krakow" class="lang-pl">Kraków</a><a href="#krakow" class="lang-en">Kraków</a></li>
     <li><a href="#transport" class="lang-pl">Transport</a><a href="#transport" class="lang-en">Transport</a></li>
-    <li><a href="#zasady" class="lang-pl">Zasady</a><a href="#zasady" class="lang-en">Rules</a></li>
     <li><a href="#bezp" class="lang-pl">Bezpieczeństwo</a><a href="#bezp" class="lang-en">Safety</a></li>
     <li><a href="#miejsca" class="lang-pl">Miejsca</a><a href="#miejsca" class="lang-en">Places</a></li>
+    <li><a href="#kuchnia" class="lang-pl">Kuchnia</a><a href="#kuchnia" class="lang-en">Food</a></li>
+    <li><a href="#zwierzaki" class="lang-pl">Zwierzaki</a><a href="#zwierzaki" class="lang-en">Pets</a></li>
   </ul>
   <div class="nav-lang">
     <button class="nav-lang-btn active" onclick="setLang('pl')">PL</button>
@@ -52,12 +55,145 @@
 <!-- ══ INTRO STRIP ══ -->
 <section id="intro">
   <div class="intro-inner">
-    <span class="intro-eyebrow">BENNO · ul. Cieszyńska 9</span>
-    <div class="intro-divider"></div>
-    <h1 class="intro-title lang-pl">Żyj lokalnie,<br>mieszkaj wyjątkowo.</h1>
-    <h1 class="intro-title lang-en">Live like a local,<br>stay exceptionally.</h1>
-    <p class="intro-body lang-pl">Oddajemy w Twoje ręce ten przewodnik, byś mógł poczuć Kraków dokładnie tak, jak my go czujemy – bez pośpiechu i turystycznej rutyny. Znajdziesz tutaj sprawdzone patenty na to, jak się poruszać i o czym pamiętać, aby Twój pobyt był maksymalnie komfortowy.</p>
-    <p class="intro-body lang-en">We're delighted to share this guide with you so you can experience Kraków just as we do – without the rush or the usual tourist routines. Inside you'll find insider tips on how to navigate the city and essential reminders to ensure your stay is as seamless and comfortable as possible.</p>
+    <h1 class="intro-title lang-pl">Twój krakowski przewodnik.</h1>
+    <h1 class="intro-title lang-en">Your Kraków guide.</h1>
+    <p class="intro-body lang-pl">Witaj w Benno, Twoim drugim domu w sercu Krakowa! Przygotowaliśmy ten przewodnik, abyś mógł zobaczyć Kraków naszymi oczami i w pełni doświadczyć jego wyjątkowości. Znajdziesz tu sprawdzone patenty na to, jak się poruszać i o czym pamiętać, aby Twój pobyt tutaj był maksymalnie komfortowy.</p>
+    <p class="intro-body lang-en">Welcome to Benno – your second home, away from home! We've put together this guide so you can see Kraków through our eyes and fully experience its unique vibe. Inside you'll find our tried-and-true tips on getting around and what to keep in mind to make your stay as comfortable as possible.</p>
+  </div>
+</section>
+
+<!-- ══ REGULAMIN / HOUSE RULES ══ -->
+<section id="regulamin" class="section">
+  <div class="container">
+    <p class="section-label lang-pl">REGULAMIN</p>
+    <p class="section-label lang-en">HOUSE RULES</p>
+    <h2 class="section-title lang-pl">Zadomów się u nas</h2>
+    <h2 class="section-title lang-en">Make yourself at home</h2>
+    <div class="section-divider"></div>
+
+    <div class="rule-highlights">
+      <div class="rule-card">
+        <span class="rc-label">WiFi</span>
+        <div class="rc-row"><span class="lang-pl">Nazwa</span><span class="lang-en">Network</span><span>benno</span></div>
+        <div class="rc-row"><span class="lang-pl">Hasło</span><span class="lang-en">Password</span><span>moderncomfort</span></div>
+      </div>
+      <div class="rule-card">
+        <span class="rc-label lang-pl">RECEPCJA · CZYNNA CAŁĄ DOBĘ</span>
+        <span class="rc-label lang-en">RECEPTION · OPEN 24/7</span>
+        <div class="rc-big">+48 533 378 401</div>
+        <div class="rc-row"><span class="lang-pl">W razie potrzeby wystarczy podejść lub zadzwonić.</span><span class="lang-en">Just stop by or give us a call whenever you need us.</span></div>
+      </div>
+    </div>
+
+    <div class="transport-list">
+
+      <div class="transport-item">
+        <div class="transport-label lang-pl">Cisza nocna: 22:00–6:00</div>
+        <div class="transport-label lang-en">Quiet hours: 10:00 PM – 6:00 AM</div>
+        <p class="lang-pl">Prosimy o uszanowanie spokoju i wypoczynku innych gości.</p>
+        <p class="lang-en">We love the good energy but please, respect the peace and rest of your fellow guests during the night.</p>
+      </div>
+
+      <div class="transport-item">
+        <div class="transport-label lang-pl">Śniadania: 8:00–13:00</div>
+        <div class="transport-label lang-en">Breakfast: 8:00 AM – 1:00 PM</div>
+        <p class="lang-pl">Zapraszamy na śniadania do restauracji PORA. O drogę zapytaj w recepcji.</p>
+        <p class="lang-en">Start your day right! Just ask the reception for directions to PORA restaurant – we'll gladly point the way.</p>
+      </div>
+
+      <div class="transport-item">
+        <div class="transport-label lang-pl">Zakaz palenia i organizowania imprez</div>
+        <div class="transport-label lang-en">No smoking &amp; no parties</div>
+        <p class="lang-pl">Dbajmy o świeżość apartamentów. Opłata za naruszenie zasad: 500 PLN.</p>
+        <p class="lang-en">Let's keep the apartments fresh and clean. Breaking the rule comes with a 500 PLN fee.</p>
+      </div>
+
+      <div class="transport-item">
+        <div class="transport-label lang-pl">Zwierzęta mile widziane!</div>
+        <div class="transport-label lang-en">Pets are more than welcome!</div>
+        <p class="lang-pl">Uwielbiamy gościć Twoich czworonożnych przyjaciół.</p>
+        <p class="lang-en">We love having your furry friends around.</p>
+      </div>
+
+      <div class="transport-item">
+        <div class="transport-label lang-pl">Świeże ręczniki</div>
+        <div class="transport-label lang-en">Fresh towels</div>
+        <p class="lang-pl">Jeśli Twój pobyt trwa dłużej niż 5 dni, chętnie wymienimy ręczniki w połowie pobytu. Zgłoś taką potrzebę w recepcji.</p>
+        <p class="lang-en">Staying with us for more than 5 days? We'll happily swap your towels halfway through your stay. Just let the reception know.</p>
+      </div>
+
+      <div class="transport-item">
+        <div class="transport-label lang-pl">Wyrzucanie śmieci</div>
+        <div class="transport-label lang-en">Trash disposal</div>
+        <p class="lang-pl">Gdy będziesz chciał wyrzucić śmieci, zostaw je przed drzwiami i poinformuj recepcję – my zajmiemy się resztą.</p>
+        <p class="lang-en">Whenever you need to take out the trash, simply leave the bags outside your door and drop a quick line to the reception – we'll handle the rest.</p>
+      </div>
+
+      <div class="transport-item">
+        <div class="transport-label lang-pl">Woda z kranu</div>
+        <div class="transport-label lang-en">Stay hydrated</div>
+        <p class="lang-pl">Nie musisz kupować wody – woda z kranu w Krakowie jest zdatna do picia.</p>
+        <p class="lang-en">No need to buy bottled water! Kraków's tap water is perfectly safe, clean and great to drink.</p>
+      </div>
+
+      <div class="transport-item">
+        <div class="transport-label lang-pl">Telewizor Smart TV</div>
+        <div class="transport-label lang-en">Smart TV</div>
+        <p class="lang-pl">Telewizor w apartamencie posiada funkcję SMART. Aby korzystać z serwisów takich jak Netflix, zaloguj się własnym kontem.</p>
+        <p class="lang-en">Your apartment is equipped with a Smart TV. Feel free to log in with your own credentials to enjoy Netflix and other favourite streaming platforms.</p>
+      </div>
+
+      <div class="transport-item">
+        <div class="transport-label lang-pl">Bezpieczeństwo</div>
+        <div class="transport-label lang-en">Security</div>
+        <p class="lang-pl">Części wspólne obiektu są monitorowane dla bezpieczeństwa wszystkich gości.</p>
+        <p class="lang-en">For everyone's safety, all common areas in the building are monitored by CCTV.</p>
+      </div>
+
+      <div class="transport-item">
+        <div class="transport-label lang-pl">Rzeczy osobiste</div>
+        <div class="transport-label lang-en">Personal belongings</div>
+        <p class="lang-pl">Za rzeczy pozostawione w mieszkaniu odpowiadasz Ty – Benno nie ponosi odpowiedzialności za zgubione przedmioty.</p>
+        <p class="lang-en">Please keep an eye on your stuff. You are responsible for items left in the apartment and Benno cannot be held liable for lost belongings.</p>
+      </div>
+
+      <div class="transport-item">
+        <div class="transport-label lang-pl">Sauna i jacuzzi</div>
+        <div class="transport-label lang-en">Sauna &amp; jacuzzi</div>
+        <p class="lang-pl">Czynne codziennie w godzinach 8:00–14:00 oraz 16:00–22:00. Prosimy o zapoznanie się z regulaminem korzystania z poszczególnych stref.</p>
+        <p class="lang-en">Open daily from 8:00 AM – 2:00 PM and 4:00 PM – 10:00 PM. Please take a moment to read the specific rules for these zones before jumping in.</p>
+      </div>
+
+      <div class="transport-item">
+        <div class="transport-label lang-pl">Siłownia</div>
+        <div class="transport-label lang-en">Gym</div>
+        <p class="lang-pl">Korzystanie z siłowni wymaga wcześniejszego wpisania się do grafiku w recepcji.</p>
+        <p class="lang-en">To use the gym, make sure to book your slot at the reception beforehand.</p>
+      </div>
+
+      <div class="transport-item">
+        <div class="transport-label lang-pl">Wymeldowanie</div>
+        <div class="transport-label lang-en">Check-out</div>
+        <p class="lang-pl">Następuje do godziny 11:00. W przypadku wcześniejszego wyjazdu prosimy o kontakt z recepcją.</p>
+        <p class="lang-en">Check-out time is 11:00 AM. If you're planning an early departure, please let our reception team know in advance.</p>
+      </div>
+
+      <div class="transport-item">
+        <div class="transport-label lang-pl">Usterki i pomoc</div>
+        <div class="transport-label lang-en">Need help?</div>
+        <p class="lang-pl">W razie usterek lub problemów skontaktuj się z recepcją: +48 533 378 401.</p>
+        <p class="lang-en">In case of any issue, maintenance needs or questions, just call the reception: +48 533 378 401.</p>
+      </div>
+
+    </div>
+
+    <div class="info-box" style="margin-top:2rem">
+      <h3 class="lang-pl">Postanowienia końcowe</h3>
+      <h3 class="lang-en">Final provisions</h3>
+      <p class="lang-pl">Korzystając z Benno, akceptujesz niniejszy regulamin. Benno zastrzega sobie prawo do czasowego zamknięcia niektórych udogodnień lub wprowadzania zmian w regulaminie. Regulamin dostępny jest w recepcji oraz w apartamencie. Twoje uwagi i sugestie są dla nas cenne – prosimy zgłaszać je w recepcji.</p>
+      <p class="lang-en">By staying at Benno, you accept these house rules. Benno reserves the right to temporarily close certain facilities or update the rules if needed. The full rulebook is always available at the reception and in your apartment. We value your feedback – if you have any suggestions or comments, please share them with our reception team.</p>
+    </div>
+
   </div>
 </section>
 
@@ -70,14 +206,14 @@
     <h2 class="section-title lang-en">Kraków in a Nutshell</h2>
     <div class="section-divider"></div>
     <div class="two-col">
-      <p class="col-main lang-pl">Kraków to jedno z najstarszych i najpiękniejszych miast w Polsce, w którym wielowiekowa historia przeplata się z nowoczesnym rytmem metropolii. Wybierając Electrę przy Cieszyńskiej 9, zamieszkasz na styku dwóch fascynujących światów.</p>
-      <p class="col-main lang-en">Kraków is one of Poland's oldest and most beautiful cities, where centuries of history continuously intertwine with the rhythm of a modern metropolis. By choosing Benno at 9 Cieszyńska Street, you are staying right at the crossroads of two fascinating worlds.</p>
-      <p class="col-sub lang-pl">Z jednej strony masz majestatyczne i pełne energii Stare Miasto, z drugiej – kameralną Krowodrzę, która urzeka spokojem i kojącą bliskością natury. Te dwa odmienne oblicza Krakowa idealnie się tu przenikają, tworząc unikalną przestrzeń pełną inspirujących kontrastów.</p>
-      <p class="col-sub lang-en">On one hand, you have the majestic and high-energy Old Town; on the other, the intimate charm of Krowodrza, which captivates with its tranquility and soothing proximity to nature. These two distinct sides of Kraków blend beautifully here, creating a unique space full of inspiring contrasts.</p>
+      <p class="col-main lang-pl">Kraków to jedno z najstarszych i najpiękniejszych miast w Polsce – dawna stolica kraju, pełna zabytków i kultury. Nasze ulubione dzielnice, Stare Miasto, Kazimierz i Podgórze, tworzą serce miasta, które najlepiej zwiedzać pieszo.</p>
+      <p class="col-main lang-en">Kraków – the former capital of the country packed with history and culture – is one of the oldest and most beautiful cities in Poland. Our favourite neighborhoods, the Old Town, Kazimierz Jewish Quarter and Podgórze District form the heart of the city, which is definitely best explored on foot.</p>
+      <p class="col-sub lang-pl">To właśnie na tych ulicach wyraźnie widać unikatowy charakter Krakowa. Stare Miasto to królewski rozmach i zabytki, a nasz Kazimierz – artystyczna swoboda, murale i tętniące życiem knajpki. Te dwa odmienne światy idealnie się tu ze sobą uzupełniają, tworząc unikalną przestrzeń pełną fascynujących kontrastów.</p>
+      <p class="col-sub lang-en">It's on these streets that Kraków's unique character truly shines. While the Old Town is all about royal grandeur and historic monuments, Kazimierz offers artistic freedom, street art and vibrant local spots. These two different worlds complement each other perfectly, creating a one-of-a-kind space full of fascinating contrasts.</p>
     </div>
     <div class="pull-quote">
-      <p class="lang-pl">Dwa odmienne oblicza Krakowa — Stare Miasto i kameralna Krowodrza — idealnie się tu przenikają, tworząc unikalną przestrzeń pełną inspirujących kontrastów.</p>
-      <p class="lang-en">These two distinct sides of Kraków blend beautifully here, creating a unique space full of inspiring contrasts.</p>
+      <p class="lang-pl">Stare Miasto to królewski rozmach i zabytki, a Kazimierz – artystyczna swoboda, murale i tętniące życiem knajpki. Dwa odmienne światy, które idealnie się uzupełniają.</p>
+      <p class="lang-en">The Old Town is all about royal grandeur, while Kazimierz offers artistic freedom and street art. Two different worlds that complement each other perfectly.</p>
     </div>
   </div>
 </section>
@@ -95,22 +231,22 @@
       <div class="transport-item">
         <div class="transport-label lang-pl">Pieszo</div>
         <div class="transport-label lang-en">On foot</div>
-        <p class="lang-pl">Najważniejsze punkty Starego Miasta i Krowodrzy masz na wyciągnięcie ręki, dlatego najbliższą okolicę najlepiej odkrywać na piechotę.</p>
-        <p class="lang-en">The highlights of both the Old Town and Krowodrza are right at your doorstep, making walking the absolute best way to explore the immediate neighborhood.</p>
+        <p class="lang-pl">Najważniejsze punkty Starego Miasta i Kazimierza masz na wyciągnięcie ręki, dlatego najbliższą okolicę najlepiej odkrywać na piechotę.</p>
+        <p class="lang-en">The most important spots in the Old Town and Kazimierz are right at your fingertips so the immediate area is definitely best explored on foot.</p>
       </div>
 
       <div class="transport-item">
         <div class="transport-label lang-pl">Przechodzenie przez drogę</div>
         <div class="transport-label lang-en">Jaywalking</div>
         <p class="lang-pl">Pamiętaj, że w Polsce nie wolno przechodzić przez pasy na czerwonym świetle. Nawet jeśli ulica wydaje się pusta, taki skrót może zakończyć się mandatem.</p>
-        <p class="lang-en">Please remember that in Poland crossing the street on a red light is strictly prohibited. Even if the road seems completely empty, taking this shortcut can result in a fine.</p>
+        <p class="lang-en">Remember that in Poland crossing the street on a red light is strictly prohibited. Even if the road seems completely empty, jaywalking can quickly get you a fine. So embrace the Kraków chill and always wait for the green light.</p>
       </div>
 
       <div class="transport-item">
         <div class="transport-label lang-pl">Komunikacja miejska</div>
         <div class="transport-label lang-en">Public transport</div>
         <p class="lang-pl">Lokalna sieć tramwajów oraz autobusów jest świetnie rozwinięta i dociera w każdy zakątek miasta. To bardzo wygodny sposób, by szybko dostać się na miejsce i ominąć uliczne korki.</p>
-        <p class="lang-en">The local tram and bus network is highly developed and reaches every corner of the city. It's a very convenient way to get to your destination quickly while smoothly bypassing city traffic.</p>
+        <p class="lang-en">The local network of trams and buses is highly developed and reaches every corner of the city. It's a very convenient way to get to your destination quickly while smoothly bypassing traffic jams.</p>
       </div>
 
       <div class="transport-item">
@@ -126,35 +262,35 @@
         <div class="transport-label lang-pl">Aplikacja Jakdojade</div>
         <div class="transport-label lang-en">Jakdojade app</div>
         <p class="lang-pl">To lokalny niezbędnik, który szybko wyznaczy dla Ciebie najbardziej optymalną trasę i sprawdzi aktualne rozkłady jazdy. Z poziomu tej aplikacji za pomocą kilku kliknięć kupisz też bilet komunikacji miejskiej.</p>
-        <p class="lang-en">This is a local essential. It quickly finds the most optimal route for you and checks real-time schedules. You can also purchase public transport tickets directly through the app with just a few taps.</p>
+        <p class="lang-en">This is a local must-have. It will quickly find the best route for you and check the current timetables. You can also buy your public transport tickets directly in the app with just a few clicks.</p>
       </div>
 
       <div class="transport-item">
         <div class="transport-label lang-pl">Aplikacje przewozowe</div>
         <div class="transport-label lang-en">Ride-hailing apps</div>
         <p class="lang-pl">Jeśli potrzebujesz komfortowego transportu pod same drzwi, postaw na sprawdzone i bezpieczne rozwiązania. Uber, Bolt i Free Now działają tu bardzo sprawnie, gwarantując wygodny powrót o każdej porze.</p>
-        <p class="lang-en">If you need comfortable, door-to-door transport, opt for trusted and secure solutions. Uber, Bolt and Free Now work very smoothly here, guaranteeing a convenient ride back at any time.</p>
+        <p class="lang-en">If you need comfortable, door-to-door transport, go for trusted and safe options. Uber, Bolt and Free Now work very smoothly here, guaranteeing a convenient ride back at any time.</p>
       </div>
 
       <div class="transport-item">
         <div class="transport-label lang-pl">Hulajnogi na minuty</div>
         <div class="transport-label lang-en">E-scooters</div>
         <p class="lang-pl">Miasto jest pełne elektrycznych hulajnóg na wynajem, które błyskawicznie odblokujesz za pomocą aplikacji w smartfonie. To świetna alternatywa na szybkie przemieszczanie się na krótkie dystanse.</p>
-        <p class="lang-en">The city is full of electric scooters for rent, which you can unlock in seconds via a smartphone app. They are a great alternative for quick, short-distance trips.</p>
+        <p class="lang-en">The city is full of electric scooters for rent, which you can unlock in seconds via a smartphone app. It's a great alternative for getting around quickly over short distances.</p>
       </div>
 
       <div class="transport-item">
         <div class="transport-label lang-pl">Płatne parkowanie</div>
         <div class="transport-label lang-en">Paid parking</div>
-        <p class="lang-pl">Pamiętaj, że niemal całe centrum Krakowa oraz Krowodrza objęte są strefą płatnego parkowania. Swój postój opłacisz w ulicznych parkomatach lub za pomocą dedykowanych aplikacji mobilnych.</p>
-        <p class="lang-en">Keep in mind that almost the entire city center and Krowodrza are covered by a paid parking zone. You can pay for parking at street parking meters or via dedicated mobile apps.</p>
+        <p class="lang-pl">Pamiętaj, że niemal całe centrum Krakowa oraz Kazimierz objęte są strefą płatnego parkowania. Swój postój opłacisz w ulicznych parkomatach lub za pomocą dedykowanych aplikacji mobilnych.</p>
+        <p class="lang-en">Keep in mind that almost the entire city center and Kazimierz are paid parking zones. You can pay for your spot at the street parking meters or by using dedicated mobile parking apps.</p>
       </div>
 
       <div class="transport-item">
         <div class="transport-label lang-pl">Strefa Czystego Transportu</div>
         <div class="transport-label lang-en">Low Emission Zone (LEZ)</div>
         <p class="lang-pl">W Krakowie obowiązuje SCT obejmująca niemal całe miasto w jego granicach administracyjnych. Do Strefy swobodnie wjadą pojazdy:</p>
-        <p class="lang-en">Kraków has a LEZ covering almost the entire city within its administrative boundaries. The following vehicles can enter the zone freely:</p>
+        <p class="lang-en">Kraków has a LEZ covering almost the entire city within its administrative borders. The following vehicles can enter freely:</p>
         <ul class="transport-list-items lang-pl">
           <li>elektryczne, wodorowe oraz zasilane gazem ziemnym (CNG);</li>
           <li>benzynowe (w tym na LPG) spełniające normę Euro 4 lub wyprodukowane po 2005 roku;</li>
@@ -192,7 +328,7 @@
 
       <div class="transport-item">
         <div class="transport-label lang-pl">Nie hałasuj nocą</div>
-        <div class="transport-label lang-en">Keep noise levels down at night</div>
+        <div class="transport-label lang-en">Don't make noise at night</div>
         <p class="lang-pl">Historyczne krakowskie kamienice mają ogromny urok, ale też doskonałą akustykę, dlatego pamiętaj o przestrzeganiu ciszy nocnej po 22:00.</p>
         <p class="lang-en">Historic Kraków tenement houses have incredible charm but they also have excellent acoustics. Please remember to respect the quiet hours after 10:00 PM.</p>
       </div>
@@ -206,14 +342,14 @@
 
       <div class="transport-item">
         <div class="transport-label lang-pl">Nie korzystaj z nieoznakowanych taksówek</div>
-        <div class="transport-label lang-en">Avoid unmarked taxis</div>
+        <div class="transport-label lang-en">Don't use unmarked taxis</div>
         <p class="lang-pl">Unikaj wsiadania do przypadkowych aut bez wyraźnego logo korporacji i cennika. To nie tylko ryzyko mocno zawyżonego rachunku, ale też kwestia Twojego bezpieczeństwa. Wybieraj wyłącznie sprawdzone aplikacje lub licencjonowane taksówki.</p>
-        <p class="lang-en">Refrain from getting into random cars that lack a clear company logo and a visible price list. It's not just a risk of getting a highly inflated bill but also a matter of your safety. Stick to trusted ride-hailing apps or licensed taxis.</p>
+        <p class="lang-en">Avoid getting into random cars without a clear company logo and a price list. It's not just a risk of getting a highly inflated bill but also a matter of your safety. Stick to trusted ride-hailing apps or licensed taxis.</p>
       </div>
 
       <div class="transport-item">
         <div class="transport-label lang-pl">Nie wsiadaj do dorożki bez ustalenia ceny</div>
-        <div class="transport-label lang-en">Don't get into a horse carriage without agreeing on a price first</div>
+        <div class="transport-label lang-en">Don't get into a horse carriage without agreeing on a price</div>
         <p class="lang-pl">Ta prosta zasada uchroni Cię przed finansową niespodzianką i pozwoli w pełni cieszyć się atrakcją.</p>
         <p class="lang-en">This simple rule will save you from an unpleasant financial surprise and let you fully enjoy the attraction.</p>
       </div>
@@ -222,7 +358,7 @@
         <div class="transport-label lang-pl">Naganiacze</div>
         <div class="transport-label lang-en">Beware of street promoters (touts)</div>
         <p class="lang-pl">W popularnych miejscach, jak Rynek Główny, możesz natknąć się na osoby zaczepiające turystów i zapraszające ich do „najlepszych" klubów czy wyjątkowych atrakcji. Takie propozycje często kończą się zawyżonymi rachunkami, presją na płatność, a czasem także niebezpiecznymi sytuacjami – jak podawanie alkoholu w podejrzanych okolicznościach i upijanie. Nasza rada? Jeśli ktoś Cię zaczepi, uprzejmie odmów i kontynuuj spacer. Wybieraj miejsca z dobrymi opiniami lub polecane przez miejscowych – to bezpieczniejsza i znacznie przyjemniejsza opcja.</p>
-        <p class="lang-en">In popular areas like the Main Square, you might be approached by people inviting you to the "best" clubs or "exclusive attractions". These offers often end in heavily inflated bills and sometimes even dangerous situations like being served suspicious alcohol and intentionally intoxicated. Our advice? If someone approaches you, politely decline and keep walking. Choose places with good reviews or those recommended by locals – it's a much safer and more enjoyable option.</p>
+        <p class="lang-en">In popular spots like the Main Square, you might be approached by people inviting you to the "best" clubs or "exclusive attractions". These offers often end in heavily inflated bills and sometimes even dangerous situations like being served suspicious alcohol and intentionally intoxicated. Our advice? If someone approaches you, politely decline and keep walking. Choose places with good reviews or those recommended by locals – it's a much safer and more pleasant option.</p>
       </div>
 
     </div>
@@ -240,69 +376,63 @@
     <div class="safety-grid">
       <div class="safety-items">
         <div class="safety-item">
-          <div class="safety-icon">👛</div>
+          <div class="safety-icon"><img class="svg-ic" src="images/icons/encrypted.svg" alt=""></div>
           <p class="lang-pl">Uważaj na kieszonkowców. W bardzo zatłoczonych miejscach takich jak płyta Rynku czy tramwaje łatwo stracić czujność i paść ofiarą kieszonkowców. Trzymaj telefon i dokumenty w bezpiecznym miejscu, by zamiast na pilnowaniu kieszeni, móc w pełni skupić się na zwiedzaniu.</p>
-          <p class="lang-en">Beware of pickpockets. In very crowded places, like the Main Square or on public trams, it's easy to let your guard down. Keep your phone and documents in a secure place so you can focus entirely on exploring rather than watching your pockets.</p>
+          <p class="lang-en">Watch out for pickpockets. In very crowded places, like the Main Square or on trams, it's easy to drop your guard and fall victim to pickpockets. Keep your phone and documents in a safe place so you can focus entirely on exploring instead of guarding your pockets.</p>
         </div>
         <div class="safety-item">
-          <div class="safety-icon">🆘</div>
+          <div class="safety-icon"><img class="svg-ic" src="images/icons/e911_emergency.svg" alt=""></div>
           <p class="lang-pl">Uniwersalny numer 112. W razie awaryjnych sytuacji zdrowotnych lub losowych wybierz ten bezpłatny, europejski numer. Szybko połączysz się z dyspozytorem, który zorganizuje dla Ciebie niezbędną pomoc.</p>
-          <p class="lang-en">Universal emergency number 112. In case of medical or unexpected emergencies, dial this toll-free European number. You will be quickly connected to a dispatcher who will organize the necessary assistance.</p>
+          <p class="lang-en">Universal emergency number 112. In case of an emergency situation, dial this free, European emergency number. You'll quickly connect with a dispatcher who will organize the necessary help.</p>
         </div>
       </div>
       <div class="pharmacy-card">
-        <h3 class="lang-pl">💊 Apteki czynne całą dobę</h3>
-        <h3 class="lang-en">💊 24/7 Pharmacies</h3>
-        <p class="lang-pl" style="font-size:0.85rem;opacity:0.75;margin-bottom:1rem">Jeśli potrzebujesz zakupić leki, w pobliżu działają świetnie zaopatrzone punkty apteczne otwarte 24/7:</p>
-        <p class="lang-en" style="font-size:0.85rem;opacity:0.75;margin-bottom:1rem">If you need to purchase medication, there are well-stocked, round-the-clock pharmacies located nearby:</p>
+        <h3 class="lang-pl"><img class="svg-ic" src="images/icons/medication.svg" alt="">Apteki czynne całą dobę</h3>
+        <h3 class="lang-en"><img class="svg-ic" src="images/icons/medication.svg" alt="">24/7 Pharmacies</h3>
+        <p class="lang-pl" style="font-size:0.85rem;opacity:0.75;margin-bottom:1rem">Jeśli potrzebujesz zakupić leki, w centrum Krakowa działają świetnie zaopatrzone punkty apteczne otwarte 24/7:</p>
+        <p class="lang-en" style="font-size:0.85rem;opacity:0.75;margin-bottom:1rem">If you need to buy medicine, there are well-stocked, round-the-clock pharmacies located near the city center:</p>
+        <div class="pharmacy-item">
+          <p class="ph-name lang-pl">Apteka DOZ</p>
+          <p class="ph-name lang-en">DOZ Pharmacy</p>
+          <p class="ph-addr">ul. Kalwaryjska 94</p>
+          <p class="ph-time"><img class="svg-ic" src="images/icons/directions_bus.svg" alt="">13 min &nbsp; <img class="svg-ic" src="images/icons/directions_walk.svg" alt="">25 min</p>
+        </div>
         <div class="pharmacy-item">
           <p class="ph-name lang-pl">Apteka Dr. Max</p>
           <p class="ph-name lang-en">Dr. Max Pharmacy</p>
           <p class="ph-addr">ul. Karmelicka 23</p>
-          <p class="ph-time">🚋 17 min &nbsp; 🚶 19 min</p>
-        </div>
-        <div class="pharmacy-item">
-          <p class="ph-name lang-pl">Apteka DOZ</p>
-          <p class="ph-name lang-en">DOZ Pharmacy</p>
-          <p class="ph-addr">ul. Kronikarza Galla 26</p>
-          <p class="ph-time">🚋 18 min &nbsp; 🚶 25 min</p>
-        </div>
-        <div class="pharmacy-item">
-          <p class="ph-name lang-pl">Apteka Gemini</p>
-          <p class="ph-name lang-en">Gemini Pharmacy</p>
-          <p class="ph-addr">ul. Krowoderskich Zuchów 14</p>
-          <p class="ph-time">🚋 18 min &nbsp; 🚶 29 min</p>
+          <p class="ph-time"><img class="svg-ic" src="images/icons/directions_bus.svg" alt="">19 min &nbsp; <img class="svg-ic" src="images/icons/directions_walk.svg" alt="">30 min</p>
         </div>
       </div>
     </div>
 
     <!-- Napiwki / Tipping -->
-    <h3 class="subsection-title lang-pl">Napiwki i płatności</h3>
-    <h3 class="subsection-title lang-en">Tipping &amp; Payments</h3>
+    <h3 class="subsection-title lang-pl"><img class="svg-ic" src="images/icons/account_balance_wallet.svg" alt="">Napiwki i płatności</h3>
+    <h3 class="subsection-title lang-en"><img class="svg-ic" src="images/icons/account_balance_wallet.svg" alt="">Tipping &amp; Payments</h3>
     <div class="transport-list" style="margin-top:1.2rem">
       <div class="transport-item">
         <div class="transport-label lang-pl">Płatności kartą</div>
         <div class="transport-label lang-en">Card payments</div>
         <p class="lang-pl">Płatności kartą są tutaj bardzo powszechne. Zbliżeniowo zapłacisz niemal wszędzie – od biletomatu po ulubioną kawiarnię.</p>
-        <p class="lang-en">Card payments are very common here. You can pay contactlessly almost everywhere – from public ticket machines to your favorite neighborhood café.</p>
+        <p class="lang-en">Card payments are very common here. You can pay contactlessly almost everywhere – from ticket machines to your favorite coffee shop.</p>
       </div>
       <div class="transport-item">
         <div class="transport-label lang-pl">Napiwek (5–10%)</div>
         <div class="transport-label lang-en">Tipping (5–10%)</div>
         <p class="lang-pl">Napiwek jest mile widziany, ale nieobowiązkowy.</p>
-        <p class="lang-en">Tipping is appreciated but entirely optional.</p>
+        <p class="lang-en">Tipping is appreciated but not mandatory.</p>
       </div>
       <div class="transport-item">
         <div class="transport-label lang-pl">Serwis doliczony do rachunku</div>
         <div class="transport-label lang-en">Service charge included</div>
         <p class="lang-pl">Zanim hojnie nagrodzisz obsługę, rzuć okiem na podsumowanie – lokale często automatycznie doliczają opłatę serwisową. Warto to sprawdzić, by nie płacić podwójnie.</p>
-        <p class="lang-en">Before you generously reward the staff, take a quick look at the bill summary. Many places automatically add a service charge so it's always worth checking to avoid paying twice.</p>
+        <p class="lang-en">Before you generously reward the staff, take a quick look at the bill summary. Many places automatically add a service charge (gratuity) so it's always worth checking to avoid paying twice.</p>
       </div>
     </div>
 
     <!-- Przydatne informacje / Other useful information -->
-    <h3 class="subsection-title lang-pl">Przydatne informacje</h3>
-    <h3 class="subsection-title lang-en">Other useful information</h3>
+    <h3 class="subsection-title lang-pl"><img class="svg-ic" src="images/icons/brightness_alert.svg" alt="">Przydatne informacje</h3>
+    <h3 class="subsection-title lang-en"><img class="svg-ic" src="images/icons/brightness_alert.svg" alt="">Other useful information</h3>
     <div class="transport-list" style="margin-top:1.2rem">
       <div class="transport-item">
         <div class="transport-label lang-pl">Waluta</div>
@@ -326,16 +456,16 @@
         <div class="transport-label lang-pl">Wi-Fi</div>
         <div class="transport-label lang-en">Wi-Fi</div>
         <p class="lang-pl">Bezpieczne i darmowe Wi-Fi dostępne jest w większości lokali. Wystarczy, że zapytasz obsługę o login i hasło.</p>
-        <p class="lang-en">Safe and free Wi-Fi is available in most venues. Just ask the staff for the network name and password.</p>
+        <p class="lang-en">Safe and free Wi-Fi is available in most cafes and restaurants. Just ask the staff for the login and password.</p>
       </div>
     </div>
 
     <!-- Szanuj miasto / Respect -->
     <div class="info-box" style="margin-top:2rem">
-      <h3 class="lang-pl">🏙️ Szanuj miasto i mieszkańców</h3>
-      <h3 class="lang-en">🏙️ Respect the city and its locals</h3>
+      <h3 class="lang-pl">Szanuj miasto i mieszkańców</h3>
+      <h3 class="lang-en">Respect the city and its locals</h3>
       <p class="lang-pl">Kraków to nie tylko atrakcja turystyczna, ale też miejsce życia mieszkańców. Zachowuj się z szacunkiem – dzięki temu Twoja wizyta będzie przyjemna dla wszystkich.</p>
-      <p class="lang-en">Kraków is not just a tourist attraction; it is a living city home to thousands of residents. Please be respectful of the local community and surroundings. This ensures your visit is pleasant for everyone, including our neighbors.</p>
+      <p class="lang-en">Kraków is not just a tourist attraction; it's a living, breathing city for its residents. Please be respectful of the local community and surroundings. It makes the visit so much better for everyone.</p>
     </div>
 
   </div>
@@ -345,11 +475,11 @@
 <section id="miejsca" class="section">
   <div class="container">
     <p class="section-label lang-pl">Z PIERWSZYCH STRON PRZEWODNIKÓW</p>
-    <p class="section-label lang-en">STRAIGHT FROM THE GUIDEBOOKS</p>
+    <p class="section-label lang-en">BEYOND THE GUIDEBOOKS</p>
     <h2 class="section-title lang-pl">Miejsca z duszą</h2>
     <h2 class="section-title lang-en">Places with a soul</h2>
-    <p class="section-intro lang-pl">W Benno wierzymy, że o wyjątkowości pobytu świadczą nie tylko piękne wnętrza, ale i odkrywanie miejsc z duszą. Przed Tobą nasz kuratorski wybór punktów, które definiują współczesny charakter miasta – od tętniącej energią klasyki Starego Miasta po kameralne przystanie spokoju na Krowodrzy. Oto miejsca, które sprawiają, że Kraków jest tak inspirujący.</p>
-    <p class="section-intro lang-en">At Benno, we believe that an exceptional stay is defined not only by beautiful interiors but also by discovering places with a soul. Before you is our curated selection of highlights that define the modern character of the city – from the high-energy classics of the Old Town to the intimate havens of tranquility in Krowodrza. These are the places that make Kraków so inspiring.</p>
+    <p class="section-intro lang-pl">Z Benno nie musisz planować wielkich wycieczek, bo najciekawsze krakowskie historie dzieją się tuż za rogiem. Zebraliśmy dla Ciebie ukryte adresy, do których sami wracamy z największym sentymentem. Zostaw więc klasyczny przewodnik w pokoju i odkryj Kraków, który nie musi pozować do turystycznych pocztówek.</p>
+    <p class="section-intro lang-en">With Benno you don't need to plan massive trips. Here, Kraków's most fascinating stories unfold right around the corner. We've gathered for you our favorite hidden spots that we always love returning to – so leave your classic guidebook in the room and discover a Kraków that doesn't have to pose for tourist postcards.</p>
 
     <!-- MUST-SEE -->
     <div class="cat-header">
@@ -364,9 +494,9 @@
         <div class="place-content">
           <h3 class="place-name lang-pl">Sukiennice</h3>
           <h3 class="place-name lang-en">The Cloth Hall</h3>
-          <div class="place-pills"><span class="place-pill">🚋 17 min</span><span class="place-pill">🚶 24 min</span></div>
-          <p class="place-desc lang-pl">Architektoniczna perła Rynku Głównego i symbol krakowskiej tradycji handlowej. Pod monumentalnymi sklepieniami wciąż tętni życie – znajdziesz tu kunsztowne rzemiosło i pamiątki z duszą. To jednak miejsce o wielu obliczach: pod ziemią skrywa interaktywne muzeum Rynek Podziemny, a na piętrze – Galerię Sztuki Polskiej.</p>
-          <p class="place-desc lang-en">An architectural gem of the Main Market Square and a symbol of Kraków's trading heritage. Life still bustles beneath its monumental vaults, where you'll find exquisite craftsmanship and souvenirs. Yet, this is a venue of many faces: it conceals the interactive Underground Museum below and houses the Gallery of Polish Art upstairs.</p>
+          <div class="place-pills"><span class="place-pill"><img class="svg-ic" src="images/icons/directions_walk.svg" alt="">15 min</span></div>
+          <p class="place-desc lang-pl">Kiedyś jeden z największych średniowiecznych rynków w Europie, dziś – serce miasta z majestatycznymi Sukiennicami skrywającymi kolorowe stragany, wybitną Galerią Sztuki Polskiej na piętrze oraz interaktywnym muzeum Rynek Podziemny.</p>
+          <p class="place-desc lang-en">Once one of the largest medieval squares in Europe, today it's the heart of the city. Step inside the majestic Cloth Hall packed with colorful stalls, discover the outstanding Gallery of Polish Art upstairs and explore the interactive Rynek Underground museum right beneath your feet.</p>
         </div>
       </div>
 
@@ -375,9 +505,9 @@
         <div class="place-content">
           <h3 class="place-name lang-pl">Kościół Mariacki</h3>
           <h3 class="place-name lang-en">St. Mary's Basilica</h3>
-          <div class="place-pills"><span class="place-pill">🚋 20 min</span><span class="place-pill">🚶 25 min</span></div>
-          <p class="place-desc lang-pl">Niewiele miejsc w Europie budzi tak silne emocje. Ta gotycka świątynia to nie tylko dom dla słynnego hejnału rozbrzmiewającego z wyższej wieży, ale także skarbiec sztuki sakralnej. W jej wnętrzu czeka na Ciebie mistrzowski ołtarz Wita Stwosza – jedno z najcenniejszych dzieł późnego gotyku – oraz hipnotyzujące, błękitno-złote polichromie autorstwa Jana Matejki.</p>
-          <p class="place-desc lang-en">Few places in Europe evoke such profound emotion. This Gothic temple is not only home to the famous trumpet call sounding from its higher tower, but also a treasury of sacred art. Inside, Veit Stoss's masterful altarpiece – one of the most precious works of the Late Gothic – awaits you, alongside the mesmerizing, blue-and-gold polychromies by Jan Matejko.</p>
+          <div class="place-pills"><span class="place-pill"><img class="svg-ic" src="images/icons/directions_walk.svg" alt="">15 min</span></div>
+          <p class="place-desc lang-pl">Najbardziej rozpoznawalna gotycka świątynia Krakowa, z której co godzinę rozbrzmiewa na żywo krakowski hejnał. W jej zachwycającym wnętrzu czeka na Ciebie mistrzowski ołtarz Wita Stwosza oraz hipnotyzujące polichromie Jana Matejki.</p>
+          <p class="place-desc lang-en">Kraków's most iconic Gothic basilica, where the traditional bugle call rings out live every hour. Step inside its breathtaking interior to marvel at the masterful Veit Stoss altarpiece and mesmerizing polychromes by Jan Matejko.</p>
         </div>
       </div>
 
@@ -386,9 +516,9 @@
         <div class="place-content">
           <h3 class="place-name lang-pl">Zamek Królewski na Wawelu</h3>
           <h3 class="place-name lang-en">Wawel Royal Castle</h3>
-          <div class="place-pills"><span class="place-pill">🚋 21 min</span><span class="place-pill">🚶 36 min</span></div>
-          <p class="place-desc lang-pl">Wzgórze Wawelskie to esencja królewskiego splendoru i serce polskiej historii. Renesansowy dziedziniec arkadowy zachwyca architekturą najwyższej próby, a spacer wzdłuż murów obronnych oferuje kojący widok na zakole Wisły. To idealne miejsce na niespieszne popołudnie, gdzie panorama miasta zapiera dech w piersiach.</p>
-          <p class="place-desc lang-en">Wawel Hill is the essence of royal splendor and the heart of Polish history. The Renaissance arcaded courtyard captivates with architecture of the highest caliber, while a stroll along the defensive walls offers a soothing view of the Vistula River bend. It's the perfect setting for a leisurely afternoon, where the city panorama will simply take your breath away.</p>
+          <div class="place-pills"><span class="place-pill"><img class="svg-ic" src="images/icons/directions_walk.svg" alt="">10 min</span></div>
+          <p class="place-desc lang-pl">Królewskie wzgórze z zachwycającymi renesansowymi krużgankami oraz zamkowymi murami, z których roztacza się niezapomniany widok na mieniącą się w dole Wisłę. Krajobraz godzien królów.</p>
+          <p class="place-desc lang-en">The royal hill with stunning Renaissance cloisters and castle walls offering an unforgettable view of the shimmering Vistula River below. A landscape truly fit for kings.</p>
         </div>
       </div>
 
@@ -397,31 +527,44 @@
         <div class="place-content">
           <h3 class="place-name lang-pl">Muzeum Czartoryskich</h3>
           <h3 class="place-name lang-en">Czartoryski Princes Museum</h3>
-          <div class="place-pills"><span class="place-pill">🚋 13 min</span><span class="place-pill">🚶 20 min</span></div>
-          <p class="place-desc lang-pl">Jedna z najbardziej prestiżowych i starannie wyselekcjonowanych kolekcji sztuki w Europie. To właśnie tutaj możesz stanąć twarzą w twarz ze słynną „Damą z gronostajem" Leonarda da Vinci czy pełnym dramatyzmu „Krajobrazem z miłosiernym Samarytaninem" Rembrandta. Muzeum łączy w sobie kameralność prywatnych zbiorów z rozmachem światowego formatu, zapewniając zwiedzającym doświadczenie estetyczne na najwyższym poziomie.</p>
-          <p class="place-desc lang-en">One of the most prestigious and meticulously curated art collections in Europe. It's here that you can stand face-to-face with Leonardo da Vinci's famous Lady with an Ermine or Rembrandt's dramatic Landscape with the Good Samaritan. The museum beautifully blends the intimacy of a private collection with world-class scale, ensuring an aesthetic experience of the highest order.</p>
+          <div class="place-pills"><span class="place-pill"><img class="svg-ic" src="images/icons/directions_bus.svg" alt="">12 min</span><span class="place-pill"><img class="svg-ic" src="images/icons/directions_walk.svg" alt="">25 min</span></div>
+          <p class="place-desc lang-pl">26 sal pełnych europejskiej sztuki, historii i dawnych militariów. To właśnie tutaj możesz z bliska zobaczyć słynną „Damę z gronostajem" Leonarda da Vinci czy „Krajobraz z miłosiernym Samarytaninem" Rembrandta.</p>
+          <p class="place-desc lang-en">26 rooms filled with European art, history and ancient militaria. This is where you can get an up-close look at Leonardo da Vinci's famous Lady with an Ermine and Rembrandt's Landscape with the Good Samaritan.</p>
         </div>
       </div>
 
       <div class="place-card">
-        <div class="place-photo"><img src="images/muzeum-narodowe.jpg" alt="Muzeum Narodowe"><span class="place-badge lang-pl">MUST-SEE</span><span class="place-badge lang-en">MUST-SEE</span></div>
+        <!-- Zdjęcie: Autorstwa Marco Almbauer (https://commons.wikimedia.org/wiki/User:A,Ocram) - Praca własna, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0), https://commons.wikimedia.org/w/index.php?curid=121170662 -->
+        <div class="place-photo"><img src="images/stara-synagoga.jpg" alt="Stara Synagoga"><span class="place-badge lang-pl">MUST-SEE</span><span class="place-badge lang-en">MUST-SEE</span></div>
         <div class="place-content">
-          <h3 class="place-name lang-pl">Muzeum Narodowe</h3>
-          <h3 class="place-name lang-en">The National Museum</h3>
-          <div class="place-pills"><span class="place-pill">🚋 17 min</span><span class="place-pill">🚶 29 min</span></div>
-          <p class="place-desc lang-pl">Monumentalny Gmach Główny to serce polskiego modernizmu i sztuki XX wieku. Od spektakularnych wystaw czasowych po stałe galerie prezentujące mistrzowski polski design – to miejsce pulsuje kreatywną energią. Doskonała propozycja dla każdego, kto ceni najwyższą jakość formy i chce poczuć kulturalny rytm współczesnego Krakowa, bez konieczności dalekich wypraw.</p>
-          <p class="place-desc lang-en">The monumental Main Building is the heart of Polish modernism and 20th-century art. From spectacular temporary exhibitions to permanent galleries showcasing masterfully designed Polish pieces, this space pulses with creative energy. An excellent choice for anyone who appreciates premium form and wishes to feel the cultural rhythm of modern Kraków, right in your neighborhood.</p>
+          <h3 class="place-name lang-pl">Stara Synagoga na Szerokiej</h3>
+          <h3 class="place-name lang-en">Old Synagogue on Szeroka Street</h3>
+          <div class="place-pills"><span class="place-pill"><img class="svg-ic" src="images/icons/directions_walk.svg" alt="">9 min</span></div>
+          <p class="place-desc lang-pl">Jedna z najstarszych polskich synagog. Pełniąca przez stulecia funkcję centrum życia gminy, w drugiej połowie XX wieku została przekształcona w muzeum historii i kultury żydowskiej.</p>
+          <p class="place-desc lang-en">One of the oldest synagogues in Poland. Having served as the center of community life for centuries, in the second half of the 20th century it was transformed into a museum of Jewish history and culture.</p>
         </div>
       </div>
 
       <div class="place-card">
-        <div class="place-photo"><img src="images/kazimierz.jpg" alt="Dzielnica Kazimierz"><span class="place-badge lang-pl">MUST-SEE</span><span class="place-badge lang-en">MUST-SEE</span></div>
+        <!-- Zdjęcie: Autorstwa Mach240390 (https://pl.wikipedia.org/wiki/Wikipedysta:Mach240390) - Praca własna, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0), https://commons.wikimedia.org/w/index.php?curid=58541423 -->
+        <div class="place-photo"><img src="images/bulwary.jpg" alt="Bulwary Wiślane"><span class="place-badge lang-pl">MUST-SEE</span><span class="place-badge lang-en">MUST-SEE</span></div>
         <div class="place-content">
-          <h3 class="place-name lang-pl">Dzielnica Kazimierz</h3>
-          <h3 class="place-name lang-en">Kazimierz – Jewish Quarter</h3>
-          <div class="place-pills"><span class="place-pill">🚋 28 min</span><span class="place-pill">🚶 49 min</span></div>
-          <p class="place-desc lang-pl">Fascynująca dzielnica pełna kulturowego autentyzmu i twórczej wolności, która do dziś zachwyca kontrastami. Zabytkowe synagogi sąsiadują tu z niezależnymi galeriami sztuki i autorskimi kawiarniami. Spacer po klimatycznych zaułkach ulicy Szerokiej czy Placu Nowego to inspirująca podróż w czasie, która doskonale dopełni odkrywanie różnorodnych oblicz Krakowa.</p>
-          <p class="place-desc lang-en">A fascinating neighborhood brimming with cultural authenticity and creative freedom, which continues to captivate with its contrasts. Historic synagogues stand side-by-side with independent art galleries and artisanal cafés. Wandering through the atmospheric lanes of Szeroka Street or Plac Nowy is an inspiring journey through time that perfectly complements your discovery of Kraków's diverse faces.</p>
+          <h3 class="place-name lang-pl">Bulwary Wiślane</h3>
+          <h3 class="place-name lang-en">Vistula Boulevards</h3>
+          <div class="place-pills"><span class="place-pill"><img class="svg-ic" src="images/icons/directions_walk.svg" alt="">20 min</span></div>
+          <p class="place-desc lang-pl">Malownicze trasy spacerowe i rowerowe ciągnące się wzdłuż najdłuższej rzeki Polski. To ulubione miejsce Krakowian na odpoczynek z zachwycającym widokiem na Wisłę i Wawel.</p>
+          <p class="place-desc lang-en">Picturesque walking and cycling paths stretching along Poland's longest river. It's a favorite relaxation spot for locals, offering stunning views of the Vistula and Wawel Castle.</p>
+        </div>
+      </div>
+
+      <div class="place-card">
+        <div class="place-photo"><img src="images/franciszek.jpg" alt="Bazylika św. Franciszka"><span class="place-badge lang-pl">MUST-SEE</span><span class="place-badge lang-en">MUST-SEE</span></div>
+        <div class="place-content">
+          <h3 class="place-name lang-pl">Bazylika św. Franciszka z Asyżu</h3>
+          <h3 class="place-name lang-en">Basilica of St. Francis of Assisi</h3>
+          <div class="place-pills"><span class="place-pill"><img class="svg-ic" src="images/icons/directions_walk.svg" alt="">16 min</span></div>
+          <p class="place-desc lang-pl">Gotycka świątynia, w której znajdziesz hipnotyzujące witraże i polichromie jednego z najwybitniejszych polskich artystów – Stanisława Wyspiańskiego.</p>
+          <p class="place-desc lang-en">A Gothic church where you'll find mesmerizing stained glass windows and polychromes created by one of Poland's greatest artists – Stanisław Wyspiański.</p>
         </div>
       </div>
 
@@ -429,89 +572,249 @@
 
     <!-- POZA UTARTYM SZLAKIEM / OFF THE BEATEN PATH -->
     <div class="cat-header">
-      <div class="cat-bar" style="background:#c9a84c"></div>
+      <div class="cat-bar" style="background:#a0614a"></div>
       <span class="cat-label lang-pl">POZA UTARTYM SZLAKIEM</span>
       <span class="cat-label lang-en">OFF THE BEATEN PATH</span>
     </div>
     <div class="places-grid">
 
       <div class="place-card">
-        <div class="place-photo"><img src="images/manggha.jpg" alt="Muzeum Manggha"><span class="place-badge lang-pl">POZA SZLAKIEM</span><span class="place-badge lang-en">OFF THE BEATEN PATH</span></div>
+        <div class="place-photo"><img src="images/kladka-bernatka.webp" alt="Kładka Bernatka"><span class="place-badge lang-pl">POZA SZLAKIEM</span><span class="place-badge lang-en">OFF THE BEATEN PATH</span></div>
         <div class="place-content">
-          <h3 class="place-name lang-pl">Muzeum Manggha</h3>
-          <h3 class="place-name lang-en">Manggha Museum</h3>
-          <div class="place-pills"><span class="place-pill">🚋 21 min</span><span class="place-pill">🚶 43 min</span></div>
-          <p class="place-desc lang-pl">Wyjątkowa przestrzeń, w której japoński minimalizm i harmonia spotykają się z historycznym duchem Krakowa. Położone na brzegu Wisły muzeum zachwyca nie tylko falującą architekturą projektu Araty Isozakiego, ale przede wszystkim subtelną estetyką prezentowanej sztuki. Mała Japonia w Krakowie z kameralną kawiarnią i przepięknym widokiem na Wawel – idealne miejsce na ucieczkę od zgiełku i chwilę estetycznego wytchnienia.</p>
-          <p class="place-desc lang-en">An exceptional space where Japanese minimalism and harmony meet the historic spirit of Kraków. Perched on the banks of the Vistula River, the museum enchants not only with its undulating architecture designed by Arata Isozaki but primarily with the subtle aesthetics of the art on display. A slice of Japan in Kraków, complete with an intimate café and a stunning view of Wawel Castle – the ideal escape from the bustle for a moment of aesthetic serenity.</p>
+          <h3 class="place-name lang-pl">Kładka Bernatka</h3>
+          <h3 class="place-name lang-en">Father Bernatek Footbridge</h3>
+          <div class="place-pills"><span class="place-pill"><img class="svg-ic" src="images/icons/directions_walk.svg" alt="">11 min</span></div>
+          <p class="place-desc lang-pl">Najbardziej romantyczny most w mieście, obwieszony kłódkami zakochanych. Kładkę zdobią balansujące rzeźby cyklu „Między niebem a ziemią" autorstwa wybitnego rzeźbiarza Jerzego Kędziory.</p>
+          <p class="place-desc lang-en">The most romantic bridge in the city, adorned with lovers' padlocks. The footbridge is decorated with balancing sculptures from the Between Heaven and Earth series by the outstanding sculptor Jerzy Kędziora.</p>
         </div>
       </div>
 
       <div class="place-card">
-        <div class="place-photo"><img src="images/franciszek.jpg" alt="Bazylika św. Franciszka"><span class="place-badge lang-pl">POZA SZLAKIEM</span><span class="place-badge lang-en">OFF THE BEATEN PATH</span></div>
+        <div class="place-photo"><img src="images/manggha.jpg" alt="Muzeum Manggha"><span class="place-badge lang-pl">POZA SZLAKIEM</span><span class="place-badge lang-en">OFF THE BEATEN PATH</span></div>
         <div class="place-content">
-          <h3 class="place-name lang-pl">Bazylika św. Franciszka z Asyżu</h3>
-          <h3 class="place-name lang-en">Basilica of St. Francis of Assisi</h3>
-          <div class="place-pills"><span class="place-pill">🚋 18 min</span><span class="place-pill">🚶 28 min</span></div>
-          <p class="place-desc lang-pl">Choć z zewnątrz świątynia urzeka klasycznym gotykiem, jej wnętrze skrywa jeden z najbardziej poruszających i unikalnych manifestów polskiej secesji. To tutaj możesz podziwiać genialne, wielkoformatowe dzieła Stanisława Wyspiańskiego – hipnotyzujące, pełne ekspresji polichromie oraz monumentalny witraż „Bóg Ojciec". W słoneczne dni barwne szkło oblewa wnętrze bazyliki mistycznym, wielobarwnym światłem, tworząc atmosferę, która na długo zapada w pamięć.</p>
-          <p class="place-desc lang-en">While the exterior charms with classic Gothic lines, the interior hides one of the most moving and unique manifestos of Polish Art Nouveau. Here you can admire the brilliant, large-scale masterpieces of Stanisław Wyspiański – mesmerizing, highly expressive polychromies and the monumental God the Father stained glass window. On sunny days the vibrant glass bathes the interior in a mystical, multicolored light, creating an unforgettable atmosphere.</p>
+          <h3 class="place-name lang-pl">Muzeum Manggha</h3>
+          <h3 class="place-name lang-en">Manggha Museum</h3>
+          <div class="place-pills"><span class="place-pill"><img class="svg-ic" src="images/icons/directions_walk.svg" alt="">12 min</span></div>
+          <p class="place-desc lang-pl">Najważniejsze w Polsce muzeum poświęcone sztuce i kulturze japońskiej. Mała Japonia w Krakowie z kameralną kawiarnią i przepięknym widokiem na Wawel.</p>
+          <p class="place-desc lang-en">Poland's most important museum dedicated to Japanese art and culture. A little piece of Japan in Kraków, featuring a cozy café and an unforgettable view of Wawel Castle.</p>
+        </div>
+      </div>
+
+      <div class="place-card">
+        <div class="place-photo"><img src="images/murale-kazimierz.webp" alt="Murale na Kazimierzu"><span class="place-badge lang-pl">POZA SZLAKIEM</span><span class="place-badge lang-en">OFF THE BEATEN PATH</span></div>
+        <div class="place-content">
+          <h3 class="place-name lang-pl">Murale na Kazimierzu</h3>
+          <h3 class="place-name lang-en">Kazimierz Murals</h3>
+          <div class="place-pills"><span class="place-pill"><img class="svg-ic" src="images/icons/directions_walk.svg" alt="">5 min</span></div>
+          <p class="place-desc lang-pl">Intrygująca galeria sztuki ulicznej pod gołym niebem, ukryta w wąskich uliczkach, dosłownie kilka kroków od Benno.</p>
+          <p class="place-desc lang-en">An intriguing open-air street art gallery hidden in the narrow alleys, literally right outside our doors.</p>
         </div>
       </div>
 
       <div class="place-card">
         <div class="place-photo"><img src="images/botaniczny.jpg" alt="Ogród Botaniczny"><span class="place-badge lang-pl">POZA SZLAKIEM</span><span class="place-badge lang-en">OFF THE BEATEN PATH</span></div>
         <div class="place-content">
-          <h3 class="place-name lang-pl">Ogród Botaniczny UJ</h3>
+          <h3 class="place-name lang-pl">Ogród Botaniczny</h3>
           <h3 class="place-name lang-en">Botanical Garden</h3>
-          <div class="place-pills"><span class="place-pill">🚋 23 min</span><span class="place-pill">🚶 36 min</span></div>
-          <p class="place-desc lang-pl">Najstarszy w Polsce, działający już od blisko 250 lat, ogród botaniczny. Spacer pośród wiekowych alei, zabytkowych dziewiętnastowiecznych szklarni i tysięcy rzadkich, egzotycznych gatunków roślin z całego świata to prawdziwa uczta dla zmysłów. Idealny kierunek na niespieszne popołudnie, kiedy masz ochotę zwolnić i zanurzyć się w kojącej roślinności.</p>
-          <p class="place-desc lang-en">The oldest botanical garden in Poland, flourishing for nearly 250 years. A stroll among centuries-old avenues, historic 19th-century greenhouses, and thousands of rare, exotic plant species from around the globe is a true feast for the senses. The ideal destination for a leisurely afternoon when you wish to slow down and immerse yourself in soothing greenery.</p>
+          <div class="place-pills"><span class="place-pill"><img class="svg-ic" src="images/icons/directions_bus.svg" alt="">15 min</span><span class="place-pill"><img class="svg-ic" src="images/icons/directions_walk.svg" alt="">25 min</span></div>
+          <p class="place-desc lang-pl">Najstarszy w Polsce, działający już od blisko 250 lat, ogród botaniczny. Rosnące na jego terenie rośliny – w tym liczne gatunki rzadkie i egzotyczne – tworzą jedyne takie krajobrazowe dzieło sztuki.</p>
+          <p class="place-desc lang-en">The oldest botanical garden in Poland, operating for nearly 250 years. The plants growing here – including numerous rare and exotic species – create a truly one-of-a-kind landscape masterpiece.</p>
+        </div>
+      </div>
+
+      <div class="place-card">
+        <div class="place-photo"><img src="images/krakow-eye.webp" alt="Koło Widokowe Kraków Eye"><span class="place-badge lang-pl">POZA SZLAKIEM</span><span class="place-badge lang-en">OFF THE BEATEN PATH</span></div>
+        <div class="place-content">
+          <h3 class="place-name lang-pl">Koło Widokowe Kraków Eye</h3>
+          <h3 class="place-name lang-en">Kraków Eye Ferris Wheel</h3>
+          <div class="place-pills"><span class="place-pill"><img class="svg-ic" src="images/icons/directions_walk.svg" alt="">15 min</span></div>
+          <p class="place-desc lang-pl">Nowoczesne koło widokowe wznoszące się na wysokość 50 metrów. Z poziomu przeszklonych gondoli możesz podziwiać rozległą panoramę obejmującą Zamek Królewski na Wawelu, zakole Wisły oraz Stare Miasto.</p>
+          <p class="place-desc lang-en">A modern observation wheel rising to a height of 50 meters. From the glass gondolas, you can admire a vast panorama that includes Wawel Royal Castle, the bend of the Vistula River and the Old Town.</p>
         </div>
       </div>
 
     </div>
+  </div>
+</section>
 
-    <!-- W OKOLICY / NEIGHBOURHOOD HIGHLIGHTS -->
-    <div class="cat-header">
-      <div class="cat-bar" style="background:#a0614a"></div>
-      <span class="cat-label lang-pl">LOKALNIE</span>
-      <span class="cat-label lang-en">NEIGHBORHOOD HIGHLIGHTS</span>
-    </div>
+<!-- ══ KULINARNY KOMPAS / CULINARY ══ -->
+<section id="kuchnia" class="section">
+  <div class="container">
+    <p class="section-label lang-pl">KULINARNY KOMPAS</p>
+    <p class="section-label lang-en">CULINARY COMPASS</p>
+    <h2 class="section-title lang-pl">Gdzie zjeść w Krakowie</h2>
+    <h2 class="section-title lang-en">Where to eat in Kraków</h2>
+    <p class="section-intro lang-pl">Zamiast zasypywać Cię nieskończoną listą lokali, wybraliśmy dla Ciebie absolutne perełki – od porannej dawki kofeiny po wykwintną kolację. Zaufaj naszej intuicji i daj się rozpieścić.</p>
+    <p class="section-intro lang-en">Instead of overwhelming you with an endless list of places, we've handpicked absolute gems for you – from your morning caffeine fix to an exquisite dinner. Trust our intuition and let yourself be pampered.</p>
+
     <div class="places-grid">
 
       <div class="place-card">
-        <div class="place-photo"><img src="images/kosciol-szczepana.jpg" alt="Kościół św. Szczepana"><span class="place-badge lang-pl">LOKALNIE</span><span class="place-badge lang-en">NEIGHBORHOOD</span></div>
+        <div class="place-photo"><img src="images/bar.webp" alt="BĀR"></div>
         <div class="place-content">
-          <h3 class="place-name lang-pl">Kościół św. Szczepana</h3>
-          <h3 class="place-name lang-en">Church of St. Szczepan</h3>
-          <div class="place-pills"><span class="place-pill">🚶 8 min</span></div>
-          <p class="place-desc lang-pl">Unikalna perła krakowskiego modernizmu międzywojennego w zasięgu krótkiego spaceru. Kościół św. Szczepana urzeka rzadko spotykanym wnętrzem w stylu art déco, gdzie monumentalna surowość bryły harmonizuje z kunsztownymi, geometrycznymi detalami. To niezwykłe miejsce, omijane przez masową turystykę, zachwyci każdego konesera architektury szukającego ciszy i nieoczywistych form.</p>
-          <p class="place-desc lang-en">A unique gem of interwar Polish modernism within a short walk from your door. Church of St. Szczepan captivates with a rare Art Deco interior, where the monumental simplicity of the structure harmonizes beautifully with intricate, geometric details. Unspoiled by mass tourism, this extraordinary venue will delight any architecture connoisseur seeking quietude and unconventional forms.</p>
+          <h3 class="place-name">BĀR</h3>
+          <span class="place-tag lang-pl">azjatycka kuchnia fusion</span>
+          <span class="place-tag lang-en">Asian fusion cuisine</span>
+          <p class="place-desc lang-pl">Miejsce, gdzie klasyczny street food zyskuje zupełnie nowe, autorskie oblicze. W menu króluje to, co na Dalekim Wschodzie najpyszniejsze – od rozgrzewającego ramenu po pełne umami tsukemono – a całość dopełniają koktajle od mistrzów z The Trust Bar.</p>
+          <p class="place-desc lang-en">A place where classic street food gets a completely new, original twist. The menu is ruled by the most delicious flavors of the Far East – from warming ramen to umami-packed tsukemono – all perfectly complemented by cocktails from the masters at The Trust Bar.</p>
         </div>
       </div>
 
       <div class="place-card">
-        <div class="place-photo"><img src="images/park-krakowski.jpg" alt="Park Krakowski"><span class="place-badge lang-pl">LOKALNIE</span><span class="place-badge lang-en">NEIGHBORHOOD</span></div>
+        <div class="place-photo"><img src="images/kropka.webp" alt="Kropka"></div>
         <div class="place-content">
-          <h3 class="place-name lang-pl">Park Krakowski im. Marka Grechuty</h3>
-          <h3 class="place-name lang-en">Park Krakowski (Marek Grechuta Park)</h3>
-          <div class="place-pills"><span class="place-pill">🚶 12 min</span></div>
-          <p class="place-desc lang-pl">Założony w XIX wieku na wzór ogrodów wiedeńskich kameralny park o wyjątkowo wielkomiejskim, a zarazem zacisznym charakterze. Spacerując zadbanymi alejkami, odkryjesz galerię modernistycznych rzeźb plenerowych, urokliwy staw oraz przepiękne roślinne aranżacje. Znajduje się tutaj również plac zabaw, stoły piknikowe do gry w szachy, pitniki, gabinet grabowy z czytelnią i biblioteczką do wymiany książek oraz wydzielona strefa dla palaczy.</p>
-          <p class="place-desc lang-en">Established in the 19th century inspired by Viennese gardens, this intimate park boasts an exceptionally sophisticated, urban yet peaceful character. Walking along its manicured paths, you'll discover an open-air gallery of modernist sculptures, a charming pond and beautiful floral arrangements. It features a playground, picnic chess tables, drinking fountains, a hornbeam grove with a reading area and a book-sharing library, and a designated smoking zone.</p>
+          <h3 class="place-name">Kropka</h3>
+          <span class="place-tag lang-pl">polska klasyka w nowoczesnym wydaniu</span>
+          <span class="place-tag lang-en">Polish classics with a modern twist</span>
+          <p class="place-desc lang-pl">Doceniony w prestiżowym przewodniku MICHELIN lokal serwuje fine dining w luźnej atmosferze i bez grama nadęcia. Tutejsze talerze to małe dzieła sztuki. Nasza rada? Zaufaj kelnerom i koniecznie zapytaj o popisowe danie szefa kuchni.</p>
+          <p class="place-desc lang-en">Recognized in the prestigious MICHELIN Guide, this spot serves fine dining in a relaxed atmosphere without a hint of stiffness. The plates here are little works of art. Our advice? Trust the waiters and make sure to ask about the chef's signature dish.</p>
         </div>
       </div>
 
       <div class="place-card">
-        <div class="place-photo"><img src="images/park-kleparski.jpg" alt="Park Kleparski"><span class="place-badge lang-pl">LOKALNIE</span><span class="place-badge lang-en">NEIGHBORHOOD</span></div>
+        <div class="place-photo"><img src="images/pora.webp" alt="PORA"></div>
         <div class="place-content">
-          <h3 class="place-name lang-pl">Park Kleparski</h3>
-          <h3 class="place-name lang-en">Park Kleparski</h3>
-          <div class="place-pills"><span class="place-pill">🚶 8 min</span></div>
-          <p class="place-desc lang-pl">Miejsce o surowej, historycznej elegancji, skryte w cieniu XIX-wiecznych fortyfikacji Twierdzy Kraków. Park Kleparski otacza monumentalny Fort Kleparz, tworząc intrygujący mariaż zabytkowej architektury militarnej i parkowej zieleni. Ten nieoczywisty kierunek na spacer dla pasjonatów historii i osób szukających niebanalnych kadrów, oferuje głęboki oddech z dala od klasycznego zgiełku.</p>
-          <p class="place-desc lang-en">A place of raw, historic elegance, hidden in the shadow of the 19th-century fortifications of the Kraków Fortress. Park Kleparski surrounds the monumental Fort Kleparz, creating an intriguing marriage of historic military architecture and park greenery. This unconventional walking destination for history enthusiasts and those seeking striking frames offers a deep breath of fresh air away from the classic city bustle.</p>
+          <h3 class="place-name">PORA</h3>
+          <span class="place-tag lang-pl">śniadania z charakterem</span>
+          <span class="place-tag lang-en">breakfasts with character</span>
+          <p class="place-desc lang-pl">Pora na śniadaniową rewolucję! Znajdziesz tu comfort food w najlepszym wydaniu – od głębokich, maślanych nut po wyraziste, truflowe akcenty. Każda pozycja z karty otula smakiem i zaskakuje formą podania. Tylko pamiętaj, karmią tylko do 13:00!</p>
+          <p class="place-desc lang-en">It's time for a breakfast revolution! Treat yourself to comfort food at its finest – from deep, buttery notes to bold, truffle accents. Every item on the menu wraps you in flavor while surprising you with an original presentation. Just remember, they only serve food until 1:00 PM!</p>
+        </div>
+      </div>
+
+      <div class="place-card">
+        <div class="place-photo"><img src="images/auro.png" alt="Aŭro Café"></div>
+        <div class="place-content">
+          <h3 class="place-name">Aŭro Café</h3>
+          <span class="place-tag lang-pl">więcej niż kawiarnia</span>
+          <span class="place-tag lang-en">more than a café</span>
+          <p class="place-desc lang-pl">AŭRO to znacznie więcej niż przystanek na szybkie espresso – to Twoja strefa relaksu, łącząca roślinną kawiarnię z kameralnym studiem jogi i pilatesu. Złapiesz tu oddech przy wybitnej kawie speciality, wegetariańskich śniadaniach i słodkich wypiekach.</p>
+          <p class="place-desc lang-en">AŭRO is much more than a stop for a quick espresso. It's your relaxation zone, combining a plant-based café with an intimate yoga and pilates studio. You'll catch your breath here over an outstanding cup of specialty coffee, vegetarian breakfasts served all day and sweet pastries.</p>
+        </div>
+      </div>
+
+      <div class="place-card">
+        <div class="place-photo"><img src="images/filthy.png" alt="Filthy"></div>
+        <div class="place-content">
+          <h3 class="place-name">Filthy</h3>
+          <span class="place-tag lang-pl">burgerowe guilty pleasure</span>
+          <span class="place-tag lang-en">your burger guilty pleasure</span>
+          <p class="place-desc lang-pl">Tutaj rządzą soczyste smash burgery i chrupiące kanapki z panierowanym kurczakiem (albo z boczniakiem w wersji roślinnej). Własnoręcznie wypiekane bułki, autorskie sosy i ten pierwszy, ociekający kęs. A atmosfera? Luźna i przyjazna.</p>
+          <p class="place-desc lang-en">This place is ruled by juicy smash burgers and crispy breaded chicken sandwiches – or oyster mushrooms for a plant-based option. House-baked buns, signature sauces and that first, dripping bite when you just know it was worth it. And the vibe? Chill and friendly.</p>
         </div>
       </div>
 
     </div>
+  </div>
+</section>
+
+<!-- ══ ZE ZWIERZAKIEM / PETS ══ -->
+<section id="zwierzaki" class="section">
+  <div class="container">
+    <p class="section-label lang-pl">CZTERY ŁAPY</p>
+    <p class="section-label lang-en">FOUR PAWS</p>
+    <h2 class="section-title lang-pl">Kraków ze zwierzakiem</h2>
+    <h2 class="section-title lang-en">Kraków with your pet</h2>
+    <p class="section-intro lang-pl">Wierzymy, że najlepszymi wyjazdami trzeba się dzielić, dlatego w Benno Twój czworonożny przyjaciel zatrzymuje się całkowicie za darmo. Sprawdź naszą krótką, lokalną ściągę, z którą oboje bezstresowo odkryjecie miasto.</p>
+    <p class="section-intro lang-en">We believe the best trips are meant to be shared, which is why your four-legged friend stays at Benno completely free of charge. Check out our quick, local cheat sheet so you can both explore the city stress-free.</p>
+
+    <div class="pets-layout">
+    <div class="pets-illus"><img src="images/dog.png" alt="" aria-hidden="true"></div>
+    <div class="pets-content">
+    <div class="transport-list">
+
+      <div class="transport-item">
+        <div class="transport-label lang-pl">Psie ścieżki – gdzie na spacer?</div>
+        <div class="transport-label lang-en">Doggy trails – where to walk?</div>
+        <ul class="transport-list-items lang-pl">
+          <li><strong>Bulwary Wiślane i Kładka Ojca Bernatka.</strong> Zacznijcie przy Moście Grunwaldzkim, skąd rozciąga się widok na Wawel, i idźcie wzdłuż rzeki aż do Kładki, która połączy Was z Podgórzem.</li>
+          <li><strong>Okolice Kościoła na Skałce.</strong> Spokojna, pełna zieleni okolica, doskonała na krótsze spacery.</li>
+          <li><strong>Krakowskie Planty.</strong> Idealne na niespieszny, zacieniony spacer.</li>
+          <li><strong>Parki i Błonia.</strong> Jeśli Twój pies potrzebuje solidnego wybiegu, wybierzcie się na rozległe Błonia lub do Parku im. Henryka Jordana czy Parku im. Wojciecha Bednarskiego.</li>
+        </ul>
+        <ul class="transport-list-items lang-en">
+          <li><strong>Vistula Boulevards and Father Bernatek Footbridge.</strong> Start at the Grunwaldzki Bridge, which offers a beautiful view of Wawel Castle, and walk along the river right up to the Footbridge that connects you to Podgórze.</li>
+          <li><strong>Around Skałka Church.</strong> A peaceful, green area perfect for shorter strolls.</li>
+          <li><strong>Kraków Planty.</strong> Ideal for a slow-paced, shaded walk around the Old Town.</li>
+          <li><strong>Parks and Błonia Meadow.</strong> If your dog needs a solid run, head to the vast Błonia Meadow or one of Kraków's parks, such as Jordan Park or Bednarski Park.</li>
+        </ul>
+      </div>
+
+      <div class="transport-item">
+        <div class="transport-label lang-pl">Z pupilem na miasto – gdzie zjeść i wypić kawę?</div>
+        <div class="transport-label lang-en">Hitting the town with your pet – where to eat &amp; drink?</div>
+        <p class="lang-pl">Wychodząc na obiad, nie musisz zostawiać zwierzaka w pokoju. Większość tutejszych lokali wita czworonogi z otwartymi ramionami i miską wody. Nasze sprawdzone adresy:</p>
+        <p class="lang-en">When going out for lunch, you absolutely don't have to leave your pet in the room. Most local places welcome four-legged friends with open arms and a bowl of water. Our tried-and-true spots are:</p>
+        <ul class="transport-list-items lang-pl">
+          <li><strong>Na Kazimierzu i w okolicach:</strong> Bār, ONA, Aŭro Café, Ranny Ptaszek, Stara Zajezdnia, Café Kładka, LOKATOR.</li>
+          <li><strong>W innych częściach miasta:</strong> Słynna Psikawka (stworzona specjalnie z myślą o psach!), Makaroniarnia, Bezogródek przy Błoniach, Królowa Przedmieścia.</li>
+        </ul>
+        <ul class="transport-list-items lang-en">
+          <li><strong>In and around Kazimierz:</strong> Bār, ONA, Aŭro Café, Ranny Ptaszek, Stara Zajezdnia, Café Kładka, LOKATOR.</li>
+          <li><strong>In other parts of the city:</strong> the famous Psikawka (designed specifically with dogs in mind!), Makaroniarnia, Bezogródek near Błonia, Królowa Przedmieścia.</li>
+        </ul>
+      </div>
+
+      <div class="transport-item">
+        <div class="transport-label lang-pl">Kultura na czterech łapach</div>
+        <div class="transport-label lang-en">Culture on four paws</div>
+        <p class="lang-pl">Bo kto powiedział, że z psem nie można chłonąć dzieł sztuki? Z radością ugoszczą Was: Muzeum Żydowskie Galicja, Muzeum i Pracownia Witrażu oraz Muzeum Lotnictwa Polskiego (ekspozycje plenerowe). Pamiętajcie tylko o zabraniu smyczy i kagańca.</p>
+        <p class="lang-en">Who said you can't soak up some art with your dog? These institutions will gladly host you both: Galicia Jewish Museum, the Stained Glass Museum and Workshop, and the Polish Aviation Museum (outdoor spaces). Just remember to bring a leash and a muzzle.</p>
+      </div>
+
+      <div class="transport-item">
+        <div class="transport-label lang-pl">Komunikacja miejska</div>
+        <div class="transport-label lang-en">Public transport</div>
+        <p class="lang-pl">Przejazdy krakowskimi tramwajami i autobusami są dla zwierząt całkowicie darmowe. Pamiętaj jednak o żelaznej zasadzie: Twój pupil podczas jazdy musi być bezwzględnie na smyczy i w kagańcu.</p>
+        <p class="lang-en">Traveling on Kraków's trams and buses is completely free for pets. Just remember that your pet must be strictly kept on a leash and muzzled during the ride.</p>
+      </div>
+
+      <div class="transport-item">
+        <div class="transport-label lang-pl">Awaryjne zakupy zoologiczne</div>
+        <div class="transport-label lang-en">Emergency pet supplies</div>
+        <ul class="transport-list-items lang-pl">
+          <li><strong>AnimalZoone (Kazimierz)</strong> – ul. Starowiślna 80. Najbliższy, świetnie zaopatrzony sklep, zaledwie kilka kroków od Benno.</li>
+          <li><strong>AnimalZoone (Podgórze)</strong> – ul. Limanowskiego 6. Idealny punkt podczas spaceru na drugą stronę Wisły.</li>
+          <li><strong>Midi Zoo (Galeria Kazimierz)</strong> – ul. Podgórska 34. Duży, sieciowy wybór w pobliskim centrum handlowym.</li>
+        </ul>
+        <ul class="transport-list-items lang-en">
+          <li><strong>AnimalZoone (Kazimierz)</strong> – 80 Starowiślna St. The closest, well-stocked shop, just a few steps from Benno.</li>
+          <li><strong>AnimalZoone (Podgórze)</strong> – 6 Limanowskiego St. A perfect stop during a walk to the other side of the Vistula River.</li>
+          <li><strong>Midi Zoo (Galeria Kazimierz)</strong> – 34 Podgórska St. A large chain store with a wide selection in the nearby shopping mall.</li>
+        </ul>
+      </div>
+
+      <div class="transport-item">
+        <div class="transport-label lang-pl">Sprawdzeni weterynarze</div>
+        <div class="transport-label lang-en">Trusted vets</div>
+        <p class="lang-pl">Gdyby wydarzyło się coś niepokojącego, w Krakowie zawsze znajdziecie profesjonalną pomoc. Te całodobowe kliniki oddalone są o ok. 6 km od Benno (15 minut taksówką):</p>
+        <p class="lang-en">If anything worrying happens, you'll always find professional help in Kraków. These 24/7 clinics are located about 6 km from Benno (just a 15-minute taxi ride away):</p>
+        <ul class="transport-list-items lang-pl">
+          <li><strong>Klinika Weterynaryjna Arka</strong> – ul. Chłopska 2a</li>
+          <li><strong>Całodobowa Lecznica Lux-Vet24</strong> – ul. Młodej Polski 12</li>
+        </ul>
+        <ul class="transport-list-items lang-en">
+          <li><strong>Arka Veterinary Clinic</strong> – 2a Chłopska St.</li>
+          <li><strong>Lux-Vet24 24/7 Clinic</strong> – 12 Młodej Polski St.</li>
+        </ul>
+      </div>
+
+      <div class="transport-item">
+        <div class="transport-label lang-pl">Podstawowe zasady</div>
+        <div class="transport-label lang-en">Basic rules</div>
+        <ul class="transport-list-items lang-pl">
+          <li><strong>W Benno.</strong> Aby wszyscy czuli się swobodnie, na korytarzach prowadź psa na smyczy i zadbaj, by zwierzak nie urządzał głośnych koncertów, gdy zostaje sam w pokoju.</li>
+          <li><strong>Na mieście.</strong> Zawsze miej przy sobie woreczki i sprzątaj po swoim psie. To prosty gest szacunku do miasta i najlepszy sposób na uniknięcie mandatu.</li>
+        </ul>
+        <ul class="transport-list-items lang-en">
+          <li><strong>At Benno.</strong> To ensure everyone feels comfortable, please keep your dog on a leash in the hallways and make sure your pet doesn't put on loud concerts when left alone in the room.</li>
+          <li><strong>In the city.</strong> Always carry poop bags and clean up after your dog. It's a simple gesture of respect for the city and the best way to avoid a fine.</li>
+        </ul>
+      </div>
+
+    </div>
+    </div><!-- /pets-content -->
+    </div><!-- /pets-layout -->
   </div>
 </section>
 
@@ -522,8 +825,8 @@
       <img src="images/benno-logo.png" alt="Benno" class="footer-logo-img">
     </div>
     <div class="footer-right">
-      <p>ul. Cieszyńska 9, Kraków</p>
-      <p>benno.pl</p>
+      <p>Kraków</p>
+      <p>+48 533 378 401</p>
     </div>
   </div>
 </footer>
@@ -541,9 +844,9 @@
     if (btnPl && btnEn) {
       if (lang === 'pl') {
         btnPl.className = 'pill-btn pill-btn--dark';
-        btnEn.className = 'pill-btn pill-btn--outline';
+        btnEn.className = 'pill-btn pill-btn--white';
       } else {
-        btnPl.className = 'pill-btn pill-btn--outline';
+        btnPl.className = 'pill-btn pill-btn--white';
         btnEn.className = 'pill-btn pill-btn--dark';
       }
     }
@@ -561,7 +864,7 @@
     a.addEventListener('click', () => document.getElementById('nav-links').classList.remove('open'));
   });
 
-  const sections = ['krakow','transport','zasady','bezp','miejsca'];
+  const sections = ['regulamin','krakow','transport','zasady','bezp','miejsca','kuchnia','zwierzaki'];
   window.addEventListener('scroll', () => {
     let current = '';
     sections.forEach(id => {
